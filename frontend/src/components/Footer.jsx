@@ -1,12 +1,14 @@
+
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { ShieldCheck, AlertTriangle, Mountain, ExternalLink, GitBranch } from 'lucide-react';
+import { GitBranch } from 'lucide-react';
 
 const Footer = () => {
   return (
     <footer style={{ background: '#12372A', color: '#E7EFE8', marginTop: 'auto', paddingTop: '3.5rem', paddingBottom: '2rem' }}>
       <div className="container">
         <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(240px, 1fr))', gap: '2.5rem', marginBottom: '2.5rem' }}>
+
           {/* Column 1: Brand & Tagline */}
           <div>
             <div style={{ display: 'flex', alignItems: 'center', gap: '0.75rem', marginBottom: '1rem' }}>
@@ -37,8 +39,6 @@ const Footer = () => {
               <li><Link to="/guidelines" style={{ color: '#E7EFE8', transition: 'color 0.15s' }}>Preparedness Guidelines</Link></li>
             </ul>
           </div>
-        </div>
-      </div>
 
           {/* Column 3: Architecture & AABHAS Distinction */}
           <div>
@@ -54,7 +54,8 @@ const Footer = () => {
             </p>
           </div>
 
-          
+        </div>
+
         {/* Bottom Bar */}
         <div style={{ borderTop: '1px solid rgba(255, 255, 255, 0.12)', paddingTop: '1.5rem', display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: '1rem', fontSize: '0.8rem', color: '#9BB2A4' }}>
           <div>
@@ -64,6 +65,7 @@ const Footer = () => {
             Built with React, Express, Node.js &amp; MongoDB.
           </div>
         </div>
+
       </div>
     </footer>
   );
