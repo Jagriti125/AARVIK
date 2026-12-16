@@ -52,18 +52,7 @@ const Footer = () => {
             </p>
           </div>
 
-          {/* Column 4: Institutional Disclaimer */}
-          <div>
-            <h4 style={{ color: '#FFFFFF', fontSize: '1rem', marginBottom: '1rem', textTransform: 'uppercase', letterSpacing: '0.05em', display: 'flex', alignItems: 'center', gap: '0.4rem' }}>
-              <AlertTriangle size={16} color="#F2B84B" />
-              Academic Disclaimer
-            </h4>
-            <div style={{ background: 'rgba(255, 255, 255, 0.05)', padding: '0.9rem', borderRadius: 'var(--radius-md)', border: '1px solid rgba(255, 255, 255, 0.1)', fontSize: '0.78rem', color: '#C8D9CD', lineHeight: 1.5 }}>
-              This portal is a full-stack college web engineering project demonstrating CRUD operations, REST architecture, and emergency information workflows. Displayed records are demonstration data and must not be used as operational emergency directives.
-            </div>
-          </div>
-        </div>
-
+         
         {/* Bottom Bar */}
         <div style={{ borderTop: '1px solid rgba(255, 255, 255, 0.12)', paddingTop: '1.5rem', display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: '1rem', fontSize: '0.8rem', color: '#9BB2A4' }}>
           <div>
