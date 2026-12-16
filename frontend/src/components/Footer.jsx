@@ -52,7 +52,7 @@ const Footer = () => {
             </p>
           </div>
 
-         
+          
         {/* Bottom Bar */}
         <div style={{ borderTop: '1px solid rgba(255, 255, 255, 0.12)', paddingTop: '1.5rem', display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: '1rem', fontSize: '0.8rem', color: '#9BB2A4' }}>
           <div>
