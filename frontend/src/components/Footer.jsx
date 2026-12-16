@@ -37,6 +37,8 @@ const Footer = () => {
               <li><Link to="/guidelines" style={{ color: '#E7EFE8', transition: 'color 0.15s' }}>Preparedness Guidelines</Link></li>
             </ul>
           </div>
+        </div>
+      </div>
 
           {/* Column 3: Architecture & AABHAS Distinction */}
           <div>
